@@ -1,4 +1,4 @@
-FROM docker.io/victoriametrics/victoria-metrics:v1.156.0@sha256:da8a90ac0912f16589be2b96a6441a2fca4bca415c83783d972d92e3b5b66970
+FROM docker.io/victoriametrics/victoria-metrics:v1.158.0@sha256:ba4d76cc1259e3cd11333778b303a9ba3e0929c7d6331888596abb056b31e4af
 
 COPY start-victoriametrics.sh /usr/local/bin/start-victoriametrics
 RUN chmod 0555 /usr/local/bin/start-victoriametrics
